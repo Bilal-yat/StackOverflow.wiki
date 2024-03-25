@@ -1,1 +1,1 @@
-![Arch Diagram](https://github.com/foxdye96/stackoverflow/blob/main/Screenshot%20(244).png)
+![Arch Diagram](https://github.com/armirza96/stackoverflow/blob/main/architecture%20diagram.png)
